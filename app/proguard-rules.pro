@@ -1,0 +1,2 @@
+-keep class com.minimalauncher.data.** { *; }
+-keepattributes *Annotation*
